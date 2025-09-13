@@ -1,8 +1,8 @@
-/* * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-} */
+}
 
 :root {
     --color-main-background: #FFFFFF;
@@ -15,7 +15,7 @@ body {
     color: var(--color-main-text);
     background-color: var(--color-main-background);
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    line-height: 1.2;
+    line-height: 1.4;
 }
 
 h1 {
@@ -49,6 +49,7 @@ li {
 
 ul {
     list-style-position: inside;
+    padding: 5pt 0pt;
 }
 
 a {
@@ -62,6 +63,7 @@ table {
 th, td {
     padding-bottom: 5pt;
     padding-right: 20pt;
+    vertical-align: top;
 }
 
 .front {
@@ -79,10 +81,35 @@ th, td {
     width: 100%;
 }
 
-nav {
+/* nav {
     margin: auto;
     width: 100%;
     padding: 50px 0px;
+} */
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    border-radius: 10px;
+    width: 100%;
+    margin: auto;
+}
+
+nav a {
+    text-align: center;
+    background-color: var(--color-main-accent);
+    color: var(--color-main-background);
+    overflow: hidden;
+    text-decoration: none;
+    margin: 0;
+    padding: 20px 0px;
+    opacity: 0.7;
+}
+
+nav a:hover {
+    background-color: var(--color-main-accent);
+    color: var(--color-main-background);
+    opacity: 1;
 }
 
 nav ul {
