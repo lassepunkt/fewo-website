@@ -27,8 +27,34 @@ h1 {
     height: 100%;
 }
 
-.contact {
-    
+nav {
+    margin: auto;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--color-main-background);
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: var(--color-main-text);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: var(--color-main-accent);
+    color: var(--color-main-background);
 }
 
 #calendar {
