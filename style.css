@@ -206,11 +206,15 @@ footer {
     }
 
     h1 {
-        font-size: 40pt;
+        font-size: 30pt;
     }
 
     h2 {
-        font-size: 25pt;
+        font-size: 22pt;
+    }
+
+    .front-text {
+        font-size: 14pt;
     }
 
     .front {
