@@ -204,6 +204,10 @@ footer {
     display: none;
 }
 
+.to-top {
+    display: none;
+}
+
 @media (max-width: 800px) {
     body {
         margin: 2% 5%;
@@ -294,5 +298,20 @@ footer {
 
     .dropdown:hover .dropbtn {
         background-color: var(--color-main-accent);
+    }
+
+    .to-top {
+        display: block;
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+        background-color: var(--color-main-accent);
+        text-align: center;
+    }
+
+    .to-top-button {
+        text-decoration: none;
+        color: var(--color-main-background);
+        padding: 0px 20px;
     }
 }
