@@ -1,8 +1,8 @@
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
+} */
 
 :root {
     --color-main-background: #FFFFFF;
@@ -11,21 +11,23 @@
 }
 
 body {
-    margin: 2% 15%;
+    margin: 2% 20%;
     color: var(--color-main-text);
     background-color: var(--color-main-background);
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 1.2;
 }
 
 h1 {
     font-size: 60pt;
     padding: 20pt 0pt;
     text-align: center;
+    color: var(--color-main-accent);
 }
 
 h2 {
     font-size: 30pt;
-    padding: 20pt 0pt;
+    padding: 10pt 0pt;
     color: var(--color-main-accent);
 }
 
@@ -38,11 +40,11 @@ p, li, a, th, td {
 }
 
 p {
-    padding: 5pt 0pt;
+    padding-bottom: 5pt;
 }
 
 li {
-    padding: 2pt 0pt;
+    padding-bottom: 2pt;
 }
 
 ul {
@@ -63,7 +65,10 @@ th, td {
 }
 
 .front {
-    height: 400px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: space-between;
+    column-gap: 50px;
 }
 
 .front-text {
@@ -71,8 +76,7 @@ th, td {
 }
 
 .front-image {
-    float: right;
-    height: 100%;
+    width: 100%;
 }
 
 nav {
@@ -106,15 +110,26 @@ nav ul li a:hover {
     color: var(--color-main-background);
 }
 
-.row {
-    width: 100%;
-    overflow: auto;
+img {
+    border-radius: 10px;
 }
 
-.column {
-    width: 25%;
-    float: left;
-    padding: 0pt 5pt;
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+}
+
+div {
+    /* border: 1px solid red; */
+    padding: 20px 0px;
 }
 
 /* don't touch! */
@@ -145,6 +160,7 @@ nav ul li a:hover {
 
 footer {
     text-align: center;
+    padding: 50px 0px;
 }
 
 @media (max-width: 800px) {
@@ -152,11 +168,27 @@ footer {
         margin: 2% 5%;
     }
 
-    .front-image {
-        width: 100%;
+    .front {
+        grid-template-columns: 1fr;
+    }
+
+    .text-item {
+        grid-area: 2 / 1;
+    }
+
+    .img-item {
+        grid-area: 1 / 1;
     }
 
     nav {
         display: none;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
     }
 }
