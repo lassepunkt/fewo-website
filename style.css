@@ -81,11 +81,21 @@ th, td {
     width: 100%;
 }
 
-/* nav {
-    margin: auto;
-    width: 100%;
-    padding: 50px 0px;
-} */
+.gallery {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+.gallery img {
+    height: 300px;
+    align-self: center;
+    margin: 0px 20px;
+}
+
+a img:hover {
+    filter: opacity(0.5);
+}
 
 nav {
     display: grid;
@@ -217,5 +227,15 @@ footer {
 
     .container {
         grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        flex-flow: column wrap;
+    }
+
+    .gallery img {
+        height: auto;
+        width: 100%;
+        margin: 10px 0px;
     }
 }
