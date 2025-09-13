@@ -271,6 +271,7 @@ footer {
     .dropdown {
         position: relative;
         display: block;
+        padding: 0;
     }
 
     .dropdown-content {
