@@ -9,21 +9,11 @@
         <title>Ferienwohnung im Edelhof</title>
     </head>
     <body id="top">
+        <div class="to-top">
+            <a href="#top" class="to-top-button">&uarr;</a>
+        </div>
         <header>
-            <h1>
-                Ferienwohnung im Edelhof
-            </h1>
-            <div class="to-top">
-                <a href="#top" class="to-top-button">&uarr;</a>
-            </div>
-            <nav>
-                <a href="#Impressionen">Impressionen</a>
-                <a href="#Ausstattung">Ausstattung</a>
-                <a href="#Buchung">Buchung</a>
-                <a href="#Belegungskalender">Belegungskalender</a>
-                <a href="#Anreise">Anreise</a>
-            </nav>
-            <div class="dropdown">
+            <!-- <div class="dropdown">
                 <button class="dropbtn">&#9776;</button>
                 <div class="dropdown-content">
                     <a href="#Impressionen">Impressionen</a>
@@ -32,232 +22,269 @@
                     <a href="#Belegungskalender">Belegungskalender</a>
                     <a href="#Anreise">Anreise</a>
                 </div>
+            </div> -->
+            <!-- Hamburger -->
+            <button class="menu-btn" id="openMenu">☰</button>
+
+            <!-- Menü -->
+            <div class="menu" id="menu">
+                <button class="close-btn" id="closeMenu">✕</button>
+                <ul>
+                    <li><a href="#Impressionen">Impressionen</a></li>
+                    <li><a href="#Ausstattung">Ausstattung</a></li>
+                    <li><a href="#Buchung">Buchung</a></li>
+                    <li><a href="#Belegungskalender">Belegungskalender</a></li>
+                    <li><a href="#Anreise">Anreise</a></li>
+                </ul>
             </div>
+            <script>
+                const menu = document.getElementById('menu');
+                const openBtn = document.getElementById('openMenu');
+                const closeBtn = document.getElementById('closeMenu');
+
+                openBtn.addEventListener('click', () => {
+                menu.classList.add('open');
+                });
+
+                closeBtn.addEventListener('click', () => {
+                menu.classList.remove('open');
+                });
+            </script>
+            <h1>
+                Ferienwohnung im Edelhof
+            </h1>
+            <nav>
+                <a href="#Impressionen">Impressionen</a>
+                <a href="#Ausstattung">Ausstattung</a>
+                <a href="#Buchung">Buchung</a>
+                <a href="#Belegungskalender">Belegungskalender</a>
+                <a href="#Anreise">Anreise</a>
+            </nav>
         </header>
         <main>
-        <div class="front">
-            <div class="text-item">
-                <p class="front-text">Nachdem bereits einige unserer Kinder ausgezogen sind, haben wir Räume übrig, die wir als Ferienwohnung eingerichtet haben. Wir möchten damit auch Ihnen die Möglichkeit bieten in dieser schönen Wohnlage die Zeit zu genießen.</p>
-                <p class="front-text">Unser Haus haben wir über die Jahre hinweg überwiegend mit historischen Baustoffen saniert.</p>
-                <p class="front-text">Die Wohnung besteht aus einem Wohn-Schlafraum mit einem Doppelbett und einem Schlafsofa, so dass maximal vier Personen übernachten können. Ein Kinderbett und ein Hochstuhl stehen bei Bedarf zusätzlich zur Verfügung.</p>
-                <table class="contact">
-                    <tr>
-                        <th>E-Mail:</th>
-                        <td><a href="mailto:sagrauske@gmx.de">sagrauske@gmx.de</a></td>
-                    </tr>
-                    <tr>
-                        <th>Telefon:</th>
-                        <td><a href="tel:+4917656989688">0176-56989688</a></td>
-                    </tr>
-                    <tr>
-                        <th>Adresse:</th>
-                        <td>Edelhofweg 3,<br>
-                        31535 Neustadt am Rübenberge OT Dudensen</td>
-                    </tr>
-                </table>
-            </div>
-            <div class="img-item">
-                <img src="img/Außenansicht.jpg" alt="Außenansicht des Hauses" class="front-image">
-            </div>
-        </div>
-        <div id="Impressionen">
-            <h2>
-                Impressionen
-            </h2>
-            <div class="gallery">
-                <a href="img/Bett-Fernseher-Kueche - ersetzen.jpg"><img src="img/Bett-Fernseher-Kueche - ersetzen.jpg" alt=""></a>
-                <a href="img/Bett.jpg"><img src="img/Bett.jpg" alt=""></a>
-                <a href="img/Blick in den Wohn-Schlafraum.jpg"><img src="img/Blick in den Wohn-Schlafraum.jpg" alt=""></a>
-                <a href="img/Blick Kueche - Schlafraum.jpg"><img src="img/Blick Kueche - Schlafraum.jpg" alt=""></a>
-                <a href="img/Eingangstuer innen - ersetzen.jpg"><img src="img/Eingangstuer innen - ersetzen.jpg" alt=""></a>
-                <a href="img/Fernseher - ersetzen.jpg"><img src="img/Fernseher - ersetzen.jpg" alt=""></a>
-                <a href="img/IMG_1790.jpg"><img src="img/IMG_1790.jpg" alt=""></a>
-                <a href="img/Küche mit Esstisch.jpg"><img src="img/Kueche mit Esstisch.jpg" alt=""></a>
-                <a href="img/Kueche.jpg"><img src="img/Kueche.jpg" alt=""></a>
-                <a href="img/Kueche1.jpg"><img src="img/Kueche1.jpg" alt=""></a>
-                <a href="img/Schlafsofa.jpg"><img src="img/Schlafsofa.jpg" alt=""></a>
-                <a href="img/Sofa1.jpg"><img src="img/Sofa1.jpg" alt=""></a>
-                <a href="img/Toilette1.jpg"><img src="img/Toilette1.jpg" alt=""></a>
-                <a href="img/Wohn-Schlafraum.jpg"><img src="img/Wohn-Schlafraum.jpg" alt=""></a>
-            </div>
-        </div>
-        <div id="Ausstattung">
-            <h2>
-                Ausstattung
-            </h2>
-            <div class="container">
-                <div>
-                    <h3>Wohn-/Schlafraum</h3>
-                    <ul>
-                        <li>Doppelbett 160cm breit</li>
-                        <li>Schlafsofa für zwei Personen</li>
-                        <li>Fernseher</li>
-                        <li>WLAN</li>
-                        <li>USB und 220V auch am Nachttisch</li>
-                        <li>Fernseher</li>
-                    </ul>
+            <div class="front">
+                <div class="text-item">
+                    <p class="front-text">Nachdem bereits einige unserer Kinder ausgezogen sind, haben wir Räume übrig, die wir als Ferienwohnung eingerichtet haben. Wir möchten damit auch Ihnen die Möglichkeit bieten in dieser schönen Wohnlage die Zeit zu genießen.</p>
+                    <p class="front-text">Unser Haus haben wir über die Jahre hinweg überwiegend mit historischen Baustoffen saniert.</p>
+                    <p class="front-text">Die Wohnung besteht aus einem Wohn-Schlafraum mit einem Doppelbett und einem Schlafsofa, so dass maximal vier Personen übernachten können. Ein Kinderbett und ein Hochstuhl stehen bei Bedarf zusätzlich zur Verfügung.</p>
+                    <table class="contact">
+                        <tr>
+                            <th>E-Mail:</th>
+                            <td><a href="mailto:sagrauske@gmx.de">sagrauske@gmx.de</a></td>
+                        </tr>
+                        <tr>
+                            <th>Telefon:</th>
+                            <td><a href="tel:+4917656989688">0176-56989688</a></td>
+                        </tr>
+                        <tr>
+                            <th>Adresse:</th>
+                            <td>Edelhofweg 3,<br>
+                            31535 Neustadt am Rübenberge OT Dudensen</td>
+                        </tr>
+                    </table>
                 </div>
-                <div>
-                    <h3>Küche</h3>
-                    <ul>
-                        <li>Esstisch</li>
-                        <li>Kühlschrank</li>
-                        <li>Backofen</li>
-                        <li>Zwei-Platten-Kochfeld</li>
-                        <li>Kaffeemaschine mit Starterset</li>
-                        <li>Wasserkocher und Tee</li>
-                        <li>Toaster</li>
-                        <li>Ausstattung zum Kochen und Essen</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Bad</h3>
-                    <ul>
-                        <li>Dusche</li>
-                        <li>WC</li>
-                        <li>Waschbecken</li>
-                        <li>Haartrockner</li>
-                        <li>Handtücher</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Vor dem Haus</h3>
-                    <ul>
-                        <li>Autostellplatz</li>
-                        <li>Sitzgelegenheit</li>
-                    </ul>
+                <div class="img-item">
+                    <img src="img/Außenansicht.jpg" alt="Außenansicht des Hauses" class="front-image">
                 </div>
             </div>
-        </div>
-        <div id="Buchung">
-            <h2>Buchung</h2>
-            <p>
-                Ihre Buchungsanfrage nehmen Sie bitte per Mail an <a href="mailto:sagrauske@gmx.de">sagrauske@gmx.de</a> unter Angabe von Namen, Personenzahl und Termin vor.</br>
-                Freie Termine entnehmen Sie bitte dem Belegungskalender.</br>
-                Bei Fragen sind wir unter der Telefonnummer <a href="tel:+4917656989688">0176-56989688</a> zu erreichen.
-            </p>
-            <p>Wir berechnen:</p>
-            <ul>
-                <li>pro Nacht 50 € für zwei Personen,</li>
-                <li>bei Belegung von mehr als zwei Personen für Menschen ab 14 Jahre 8,- € pro Nacht,</li>
-                <li>für die obligatorische Endreinigung 30 € einmalig.</li>
-            </ul>
-            <p>Mit der Buchung wird eine Anzahlung fällig:</p>
-            <ul>
-                <li>eine Nacht: 50 €</li>
-                <li>ab zwei Nächten: 80 €</li>
-                <li>ab fünf Nächten: 120 €</li>
-            </ul>
-            <p>
-                Sie können bis 24 Stunden vor Anreise kostenfrei stornieren, bei einer Buchung ab fünf Nächten beträgt die Frist fünf Tage.</br>
-                Bei einer Stornierung nach dieser Frist behalten wir die Anzahlung ein.
-            </p>
-        </div>
-        <div id="Belegungskalender">
-            <h2>Belegungskalender</h2>
-            <div style="text-align: center; margin-bottom: 1rem;">
-                <button id="prevMonth">←</button>
-                <strong id="monthLabel">Monat Jahr</strong>
-                <button id="nextMonth">→</button>
+            <div id="Impressionen">
+                <h2>
+                    Impressionen
+                </h2>
+                <div class="gallery">
+                    <a href="img/Bett-Fernseher-Kueche - ersetzen.jpg"><img src="img/Bett-Fernseher-Kueche - ersetzen.jpg" alt=""></a>
+                    <a href="img/Bett.jpg"><img src="img/Bett.jpg" alt=""></a>
+                    <a href="img/Blick in den Wohn-Schlafraum.jpg"><img src="img/Blick in den Wohn-Schlafraum.jpg" alt=""></a>
+                    <a href="img/Blick Kueche - Schlafraum.jpg"><img src="img/Blick Kueche - Schlafraum.jpg" alt=""></a>
+                    <a href="img/Eingangstuer innen - ersetzen.jpg"><img src="img/Eingangstuer innen - ersetzen.jpg" alt=""></a>
+                    <a href="img/Fernseher - ersetzen.jpg"><img src="img/Fernseher - ersetzen.jpg" alt=""></a>
+                    <a href="img/IMG_1790.jpg"><img src="img/IMG_1790.jpg" alt=""></a>
+                    <a href="img/Kueche mit Esstisch.jpg"><img src="img/Kueche mit Esstisch.jpg" alt=""></a>
+                    <a href="img/Kueche.jpg"><img src="img/Kueche.jpg" alt=""></a>
+                    <a href="img/Kueche1.jpg"><img src="img/Kueche1.jpg" alt=""></a>
+                    <a href="img/Schlafsofa.jpg"><img src="img/Schlafsofa.jpg" alt=""></a>
+                    <a href="img/Sofa1.jpg"><img src="img/Sofa1.jpg" alt=""></a>
+                    <a href="img/Toilette1.jpg"><img src="img/Toilette1.jpg" alt=""></a>
+                    <a href="img/Wohn-Schlafraum.jpg"><img src="img/Wohn-Schlafraum.jpg" alt=""></a>
+                </div>
             </div>
-            <div id="calendar"></div>
-            <div id="loader" style="display: none; text-align: center; margin: 1rem 0;">Lade Kalender…</div>
-            <script>
-                const calendar = document.getElementById("calendar");
-                const monthLabel = document.getElementById("monthLabel");
-                const weekdays = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
-                const monthNames = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+            <div id="Ausstattung">
+                <h2>
+                    Ausstattung
+                </h2>
+                <div class="container">
+                    <div>
+                        <h3>Wohn-/Schlafraum</h3>
+                        <ul>
+                            <li>Doppelbett 160cm breit</li>
+                            <li>Schlafsofa für zwei Personen</li>
+                            <li>Fernseher</li>
+                            <li>WLAN</li>
+                            <li>USB und 220V auch am Nachttisch</li>
+                            <li>Fernseher</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Küche</h3>
+                        <ul>
+                            <li>Esstisch</li>
+                            <li>Kühlschrank</li>
+                            <li>Backofen</li>
+                            <li>Zwei-Platten-Kochfeld</li>
+                            <li>Kaffeemaschine mit Starterset</li>
+                            <li>Wasserkocher und Tee</li>
+                            <li>Toaster</li>
+                            <li>Ausstattung zum Kochen und Essen</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Bad</h3>
+                        <ul>
+                            <li>Dusche</li>
+                            <li>WC</li>
+                            <li>Waschbecken</li>
+                            <li>Haartrockner</li>
+                            <li>Handtücher</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Vor dem Haus</h3>
+                        <ul>
+                            <li>Autostellplatz</li>
+                            <li>Sitzgelegenheit</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div id="Buchung">
+                <h2>Buchung</h2>
+                <p>
+                    Ihre Buchungsanfrage nehmen Sie bitte per Mail an <a href="mailto:sagrauske@gmx.de">sagrauske@gmx.de</a> unter Angabe von Namen, Personenzahl und Termin vor.</br>
+                    Freie Termine entnehmen Sie bitte dem Belegungskalender.</br>
+                    Bei Fragen sind wir unter der Telefonnummer <a href="tel:+4917656989688">0176-56989688</a> zu erreichen.
+                </p>
+                <p>Wir berechnen:</p>
+                <ul>
+                    <li>pro Nacht 50 € für zwei Personen,</li>
+                    <li>bei Belegung von mehr als zwei Personen für Menschen ab 14 Jahre 8,- € pro Nacht,</li>
+                    <li>für die obligatorische Endreinigung 30 € einmalig.</li>
+                </ul>
+                <p>Mit der Buchung wird eine Anzahlung fällig:</p>
+                <ul>
+                    <li>eine Nacht: 50 €</li>
+                    <li>ab zwei Nächten: 80 €</li>
+                    <li>ab fünf Nächten: 120 €</li>
+                </ul>
+                <p>
+                    Sie können bis 24 Stunden vor Anreise kostenfrei stornieren, bei einer Buchung ab fünf Nächten beträgt die Frist fünf Tage.</br>
+                    Bei einer Stornierung nach dieser Frist behalten wir die Anzahlung ein.
+                </p>
+            </div>
+            <div id="Belegungskalender">
+                <h2>Belegungskalender</h2>
+                <div style="text-align: center; margin-bottom: 1rem;">
+                    <button id="prevMonth">←</button>
+                    <strong id="monthLabel">Monat Jahr</strong>
+                    <button id="nextMonth">→</button>
+                </div>
+                <div id="calendar"></div>
+                <div id="loader" style="display: none; text-align: center; margin: 1rem 0;">Lade Kalender…</div>
+                <script>
+                    const calendar = document.getElementById("calendar");
+                    const monthLabel = document.getElementById("monthLabel");
+                    const weekdays = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+                    const monthNames = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
 
-                let currentYear = new Date().getFullYear();
-                let currentMonth = new Date().getMonth(); // 0-basiert
+                    let currentYear = new Date().getFullYear();
+                    let currentMonth = new Date().getMonth(); // 0-basiert
 
-                document.getElementById("prevMonth").addEventListener("click", () => {
-                    currentMonth--;
-                    if (currentMonth < 0) {
-                        currentMonth = 11;
-                        currentYear--;
-                    }
-                    loadCalendar();
-                });
-
-                document.getElementById("nextMonth").addEventListener("click", () => {
-                    currentMonth++;
-                    if (currentMonth > 11) {
-                        currentMonth = 0;
-                        currentYear++;
-                    }
-                    loadCalendar();
-                });
-
-                function loadCalendar() {
-                    calendar.innerHTML = ""; // leeren
-                    monthLabel.textContent = `${monthNames[currentMonth]} ${currentYear}`;
-
-                    // Wochentags-Köpfe
-                    weekdays.forEach(d => {
-                        const cell = document.createElement("div");
-                        cell.className = "header";
-                        cell.textContent = d;
-                        calendar.appendChild(cell);
+                    document.getElementById("prevMonth").addEventListener("click", () => {
+                        currentMonth--;
+                        if (currentMonth < 0) {
+                            currentMonth = 11;
+                            currentYear--;
+                        }
+                        loadCalendar();
                     });
 
-                    const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
-                    const rawDay = new Date(currentYear, currentMonth, 1).getDay();
-                    const firstDay = (rawDay + 6) % 7;
+                    document.getElementById("nextMonth").addEventListener("click", () => {
+                        currentMonth++;
+                        if (currentMonth > 11) {
+                            currentMonth = 0;
+                            currentYear++;
+                        }
+                        loadCalendar();
+                    });
 
-                    document.getElementById("loader").style.display = "block";
+                    function loadCalendar() {
+                        calendar.innerHTML = ""; // leeren
+                        monthLabel.textContent = `${monthNames[currentMonth]} ${currentYear}`;
 
-                    fetch("https://fewo-cal-api.onrender.com")
-                        .then(res => res.json())
-                        .then(events => {
-                            document.getElementById("loader").style.display = "none";
-                            const occupiedDates = new Set();
-                            events.forEach(event => {
-                                let current = new Date(event.start);
-                                const end = new Date(event.end);
-                                while (current < end) {
-                                    const dateStr = current.toISOString().slice(0,10);
-                                    occupiedDates.add(dateStr);
-                                    current.setDate(current.getDate() + 1);
-                                }
-                            });
-
-                            renderDays(firstDay, daysInMonth, occupiedDates);
+                        // Wochentags-Köpfe
+                        weekdays.forEach(d => {
+                            const cell = document.createElement("div");
+                            cell.className = "header";
+                            cell.textContent = d;
+                            calendar.appendChild(cell);
                         });
-                }
 
-                function renderDays(firstDay, daysInMonth, occupied) {
-                    // Leere Zellen vor Monatsanfang
-                    for (let i = 0; i < firstDay; i++) {
-                        const empty = document.createElement("div");
-                        empty.className = "day";
-                        calendar.appendChild(empty);
+                        const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+                        const rawDay = new Date(currentYear, currentMonth, 1).getDay();
+                        const firstDay = (rawDay + 6) % 7;
+
+                        document.getElementById("loader").style.display = "block";
+
+                        fetch("https://fewo-cal-api.onrender.com")
+                            .then(res => res.json())
+                            .then(events => {
+                                document.getElementById("loader").style.display = "none";
+                                const occupiedDates = new Set();
+                                events.forEach(event => {
+                                    let current = new Date(event.start);
+                                    const end = new Date(event.end);
+                                    while (current < end) {
+                                        const dateStr = current.toISOString().slice(0,10);
+                                        occupiedDates.add(dateStr);
+                                        current.setDate(current.getDate() + 1);
+                                    }
+                                });
+
+                                renderDays(firstDay, daysInMonth, occupiedDates);
+                            });
                     }
 
-                    for (let day = 1; day <= daysInMonth; day++) {
-                        const cell = document.createElement("div");
-                        cell.className = "day";
-                        cell.textContent = day;
-
-                        const dateStr = `${currentYear}-${String(currentMonth + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
-                        if (occupied.has(dateStr)) {
-                            cell.classList.add("occupied");
+                    function renderDays(firstDay, daysInMonth, occupied) {
+                        // Leere Zellen vor Monatsanfang
+                        for (let i = 0; i < firstDay; i++) {
+                            const empty = document.createElement("div");
+                            empty.className = "day";
+                            calendar.appendChild(empty);
                         }
 
-                        calendar.appendChild(cell);
-                    }
-                }
+                        for (let day = 1; day <= daysInMonth; day++) {
+                            const cell = document.createElement("div");
+                            cell.className = "day";
+                            cell.textContent = day;
 
-                // Initial anzeigen
-                loadCalendar();
-            </script>
-        </div>
-        <div id="Anreise">
-            <h2>Anreise</h2>
-            <p>
-                Die Unterkunft steht Ihnen am Ankunftstag ab 16.00 Uhr zur Verfügung. Sollte die Unterkunft am Vortag nicht belegt sein, ist nach Absprache auch eine frühere Ankunft möglich.</br> Die Abreise erfolgt bitte bis 11.00 Uhr. Eine spätere Abreise ist nach Absprache möglich.</br> Gepäck können Sie jederzeit unterstellen.
-            </p>
-        </div>
+                            const dateStr = `${currentYear}-${String(currentMonth + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+                            if (occupied.has(dateStr)) {
+                                cell.classList.add("occupied");
+                            }
+
+                            calendar.appendChild(cell);
+                        }
+                    }
+
+                    // Initial anzeigen
+                    loadCalendar();
+                </script>
+            </div>
+            <div id="Anreise">
+                <h2>Anreise</h2>
+                <p>
+                    Die Unterkunft steht Ihnen am Ankunftstag ab 16.00 Uhr zur Verfügung. Sollte die Unterkunft am Vortag nicht belegt sein, ist nach Absprache auch eine frühere Ankunft möglich.</br> Die Abreise erfolgt bitte bis 11.00 Uhr. Eine spätere Abreise ist nach Absprache möglich.</br> Gepäck können Sie jederzeit unterstellen.
+                </p>
+            </div>
         </main>
         <footer>
             v0.4.16 | ©Copyright 2025 | <a href="https://sagrauske.com/dse.html">Datenschutzerkärung</a> | <a href="https://sagrauske.com/impressum.html">Impressum</a>
