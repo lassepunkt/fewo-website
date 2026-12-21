@@ -70,6 +70,11 @@ th, td {
     vertical-align: top;
 }
 
+th {
+    text-align: right;
+    width: 33%;
+}
+
 .front {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -118,6 +123,7 @@ nav a {
     margin: 0;
     padding: 20px 0px;
     opacity: 0.8;
+    font-size: 16pt;
 }
 
 nav a:hover {
